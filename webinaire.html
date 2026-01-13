@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Webinaire en direct - Prospection Automatisée | Polaris IA</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .live-badge {
+            background: #ef4444;
+            color: white;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: 700;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% {
+                opacity: 1;
+            }
+            50% {
+                opacity: 0.7;
+            }
+        }
+
+        .live-dot {
+            width: 8px;
+            height: 8px;
+            background: white;
+            border-radius: 50%;
+            animation: blink 1.5s infinite;
+        }
+
+        @keyframes blink {
+            0%, 100% {
+                opacity: 1;
+            }
+            50% {
+                opacity: 0.3;
+            }
+        }
+
+        .content-section {
+            margin: 40px 0;
+            padding: 30px;
+            background: var(--bg-light);
+            border-radius: 12px;
+            border-left: 4px solid var(--primary-color);
+        }
+
+        .content-section h2 {
+            color: var(--primary-color);
+            margin-bottom: 20px;
+        }
+
+        .pain-point {
+            background: #fef3c7;
+            border-left: 4px solid #f59e0b;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+
+        .solution-box {
+            background: #d1fae5;
+            border-left: 4px solid var(--success-color);
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+
+        .pricing-card {
+            background: white;
+            border: 2px solid var(--primary-color);
+            border-radius: 12px;
+            padding: 30px;
+            margin: 20px 0;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .price {
+            font-size: 48px;
+            font-weight: 700;
+            color: var(--primary-color);
+            margin: 20px 0;
+        }
+
+        .old-price {
+            text-decoration: line-through;
+            color: var(--text-light);
+            font-size: 24px;
+            margin-right: 10px;
+        }
+
+        .workflow-image {
+            background: var(--bg-light);
+            border: 2px dashed var(--border-color);
+            border-radius: 12px;
+            padding: 40px;
+            text-align: center;
+            margin: 30px 0;
+            min-height: 300px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-light);
+        }
+
+        .cta-box {
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-dark) 100%);
+            color: white;
+            padding: 40px;
+            border-radius: 12px;
+            text-align: center;
+            margin: 40px 0;
+        }
+
+        .cta-box h2 {
+            color: white;
+        }
+
+        .cta-box p {
+            color: rgba(255, 255, 255, 0.9);
+        }
+
+        .chat-box {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            width: 350px;
+            max-height: 500px;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+            overflow: hidden;
+            z-index: 1000;
+        }
+
+        .chat-header {
+            background: var(--primary-color);
+            color: white;
+            padding: 15px;
+            font-weight: 600;
+        }
+
+        .chat-messages {
+            height: 300px;
+            overflow-y: auto;
+            padding: 15px;
+            background: var(--bg-light);
+        }
+
+        .chat-input {
+            padding: 15px;
+            border-top: 1px solid var(--border-color);
+        }
+
+        @media (max-width: 768px) {
+            .chat-box {
+                width: calc(100% - 40px);
+                right: 20px;
+                left: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <div class="logo">Polaris IA</div>
+            <div class="live-badge">
+                <span class="live-dot"></span>
+                EN DIRECT
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="main-card" style="max-width: 1000px;">
+            <h1 class="text-center">Prospection Automatisée par l'IA</h1>
+            <p class="text-center" style="font-size: 18px;">avec <strong>Loïc Deparis</strong>, Responsable des Ventes chez Polaris IA</p>
+
+            <!-- Video Container -->
+            <div class="video-container">
+                <iframe
+                    src="https://www.youtube.com/embed/VOTRE_VIDEO_ID"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowfullscreen>
+                </iframe>
+            </div>
+
+            <div class="alert alert-info">
+                <strong>🎁 Restez jusqu'à la fin</strong> pour découvrir le bonus exclusif réservé aux participants d'aujourd'hui !
+            </div>
+
+            <!-- Introduction -->
+            <div class="content-section">
+                <h2>👋 Introduction</h2>
+                <p>Bonjour à tous, je m'appelle <strong>Loïc Deparis</strong>, je suis le Responsable des Ventes chez Polaris IA.</p>
+                <p>Notre mission est d'aider les éditeurs de presse à développer leurs revenus tout en réduisant leurs coûts opérationnels grâce à l'IA et à l'automatisation.</p>
+            </div>
+
+            <!-- Objectif -->
+            <div class="content-section">
+                <h2>🎯 Objectif du webinaire</h2>
+                <p>Dans cette formation, je vais vous montrer comment mettre en place un système permettant de <strong>prospecter automatiquement jusqu'à 50 annonceurs par jour</strong>, de manière personnalisée et adaptée à vos contraintes.</p>
+            </div>
+
+            <!-- Projection Client -->
+            <div class="solution-box">
+                <h2>💡 Imaginez la scène suivante...</h2>
+                <p>Vous arrivez le matin, vous ouvrez votre ordinateur...</p>
+                <p><strong>Et avant même d'avoir bu votre café :</strong></p>
+                <ul class="feature-list">
+                    <li>✅ Vous avez de nouveaux prospects annonceurs dans votre CRM</li>
+                    <li>📧 Certains ont répondu à vos emails</li>
+                    <li>💬 D'autres demandent plus d'informations</li>
+                    <li>📅 Et certains sont déjà prêts à prendre rendez-vous</li>
+                </ul>
+                <p style="font-size: 18px; margin-top: 20px;"><strong>👉 Tout ça sans que vous n'ayez rien fait la veille.</strong></p>
+                <p>C'est exactement ce système que je vais vous montrer aujourd'hui.</p>
+            </div>
+
+            <!-- Cadrage -->
+            <div class="alert alert-warning">
+                <h3>⚠️ Petite précision importante</h3>
+                <p><strong>Ce webinaire est exceptionnel.</strong> On ne le fait pas régulièrement.</p>
+                <p><strong>Restez bien jusqu'à la fin</strong>, parce qu'on aura un bonus très concret à offrir, uniquement pour les personnes présentes aujourd'hui.</p>
+                <p style="margin-top: 15px;">Ce que je vais vous expliquer aujourd'hui, <strong>beaucoup d'entreprises le facturent plusieurs milliers d'euros</strong>, sous forme de formations ou de consulting.</p>
+                <p>Ici, on va vous livrer gratuitement une méthodologie complète, testée sur le terrain, avec des résultats mesurables.</p>
+            </div>
+
+            <!-- Pain Point -->
+            <div class="pain-point">
+                <h2>😰 Parlons d'une réalité que vous connaissez tous</h2>
+                <p><strong>👉 Les revenus publicitaires baissent chaque année.</strong></p>
+                <ul class="feature-list">
+                    <li>Les CPM baissent</li>
+                    <li>Les annonceurs négocient plus fort</li>
+                    <li>Les plateformes captent l'essentiel de la valeur</li>
+                </ul>
+                <p style="margin-top: 20px;"><strong>Et dans le même temps :</strong></p>
+                <ul class="feature-list">
+                    <li>Les coûts augmentent</li>
+                    <li>Les équipes sont sous pression</li>
+                    <li>Et la prospection commerciale devient de plus en plus difficile</li>
+                </ul>
+                <p style="font-size: 18px; margin-top: 20px;">Beaucoup d'éditeurs me disent : <em>"On sait qu'il faut prospecter, mais on n'a ni le temps, ni les bons outils, ni la méthode."</em></p>
+                <p><strong>C'est exactement ce problème qu'on va résoudre aujourd'hui.</strong></p>
+            </div>
+
+            <!-- Workflow -->
+            <div class="content-section">
+                <h2>🔄 Vue globale du système</h2>
+                <p>Voici le système dans son ensemble. Ne cherchez pas à tout comprendre tout de suite, on va le détailler étape par étape.</p>
+
+                <div class="workflow-image">
+                    <div>
+                        <p style="font-size: 18px; margin-bottom: 20px;"><strong>Workflow de prospection automatisée</strong></p>
+                        <p>📊 Génération des prospects → 📁 Centralisation → 🔄 Synchronisation CRM →</p>
+                        <p>📧 Emails personnalisés → 📈 Analyse → ⚡ Optimisation continue</p>
+                        <p style="margin-top: 20px; font-style: italic; font-size: 14px;">
+                            (Vous pouvez intégrer ici votre diagramme MIRO ou une image de votre workflow)
+                        </p>
+                    </div>
+                </div>
+
+                <p><strong>L'idée est simple :</strong></p>
+                <ul class="feature-list">
+                    <li>On génère des prospects</li>
+                    <li>On centralise les données</li>
+                    <li>On synchronise avec un CRM</li>
+                    <li>On envoie des emails personnalisés</li>
+                    <li>On analyse</li>
+                    <li>Et on optimise en continu</li>
+                </ul>
+                <p style="margin-top: 20px;"><strong>Tout est automatisé, mais tout reste contrôlé.</strong></p>
+            </div>
+
+            <!-- Étapes détaillées -->
+            <div class="content-section">
+                <h2>1️⃣ Génération des prospects</h2>
+                <p>Première étape : <strong>aller chercher des annonceurs.</strong></p>
+                <p><strong>Point très important :</strong> il n'y a pas UNE seule méthode universelle.</p>
+                <p>Selon votre cible (B2B classique, marques, artistes, fabricants), on ne va pas utiliser les mêmes sources.</p>
+                <p><strong>On peut utiliser :</strong></p>
+                <ul class="feature-list">
+                    <li>Des bases de données</li>
+                    <li>Des réseaux sociaux</li>
+                    <li>Des newsletters spécialisées</li>
+                    <li>Ou des systèmes plus avancés</li>
+                </ul>
+            </div>
+
+            <div class="content-section">
+                <h2>2️⃣ Centralisation des données</h2>
+                <p>Une fois qu'on a les données, tout est <strong>centralisé et nettoyé</strong>.</p>
+                <p>En pratique, on utilise souvent : Google Sheets, Excel, ou Notion.</p>
+                <p><strong>L'important, ce n'est pas l'outil,</strong> c'est d'avoir une base unique, propre et vivante qui s'alimente tous les jours.</p>
+            </div>
+
+            <div class="content-section">
+                <h2>3️⃣ Synchronisation CRM</h2>
+                <p>Ensuite, on synchronise automatiquement ces données avec un CRM.</p>
+                <p><strong>Chaque jour :</strong></p>
+                <ul class="feature-list">
+                    <li>👉 50 nouveaux contacts entrent dans le système</li>
+                    <li>👉 Sans action humaine</li>
+                </ul>
+                <p>Le CRM devient la tour de contrôle : contacts, emails, réponses, statistiques.</p>
+            </div>
+
+            <div class="content-section">
+                <h2>4️⃣ Les emails - La partie cruciale</h2>
+                <p>Maintenant, on arrive à la partie que tout le monde redoute : <strong>les emails</strong>.</p>
+                <p><strong>Je vais être très clair :</strong></p>
+                <p style="font-size: 18px; background: white; padding: 15px; border-radius: 8px; margin: 15px 0;">
+                    👉 Ce ne sont PAS des emails marketing classiques.
+                </p>
+                <ul class="feature-list">
+                    <li>❌ Pas de logo</li>
+                    <li>❌ Pas d'images</li>
+                    <li>❌ Pas de jargon corporate</li>
+                </ul>
+                <p style="margin-top: 20px;"><strong>On cherche une chose : ouvrir une conversation humaine.</strong></p>
+            </div>
+
+            <!-- Exercice A/B Testing -->
+            <div class="solution-box">
+                <h2>🧪 Exercice A/B Testing</h2>
+                <p><strong>Exemple concret :</strong> Deux emails avec des objets très proches, un seul mot change.</p>
+                <p style="margin: 20px 0; padding: 15px; background: white; border-radius: 8px;">
+                    <strong>Email A :</strong> "Question sur votre stratégie publicitaire"<br>
+                    <strong>Email B :</strong> "Échange sur votre stratégie publicitaire"
+                </p>
+                <p><strong>Résultat :</strong> Le mot "Question" a généré <strong style="color: var(--success-color);">+40% de taux de réponse</strong> par rapport à "Échange".</p>
+                <p style="margin-top: 15px;">Et ce qui est intéressant, c'est que selon la cible, les résultats varient. <strong>Il n'y a pas de vérité universelle.</strong></p>
+            </div>
+
+            <div class="content-section">
+                <h2>5️⃣ L'importance des relances</h2>
+                <p><strong>Autre point clé : les relances.</strong></p>
+                <p>Les prospects sont occupés, ne voient pas toujours le premier mail, oublient...</p>
+                <p style="font-size: 18px; margin-top: 15px;">Dans beaucoup de cas, <strong>👉 la relance fait toute la différence.</strong></p>
+                <p>On observe régulièrement des <strong style="color: var(--success-color);">augmentations de 30 à 40%</strong> du taux de réponse simplement en ajoutant une relance intelligente.</p>
+            </div>
+
+            <!-- Peut-on le faire seul ? -->
+            <div class="alert alert-info">
+                <h3>🤔 Peut-on le faire seul ?</h3>
+                <p><strong>Soyons totalement transparents : OUI,</strong> tout ce que je vous montre là peut être fait en interne.</p>
+                <p style="margin-top: 15px;"><strong>Mais...</strong></p>
+                <p>Cela veut dire :</p>
+                <ul class="feature-list">
+                    <li>Apprendre l'email marketing</li>
+                    <li>Tester des dizaines d'objets</li>
+                    <li>Choisir les bons outils</li>
+                    <li>Créer les automatisations</li>
+                    <li>Corriger les bugs</li>
+                    <li>Analyser les données</li>
+                </ul>
+                <p style="font-size: 18px; margin-top: 20px;"><strong>Et pendant ce temps-là... 👉 vous ne vendez pas.</strong></p>
+            </div>
+
+            <!-- Offre Polaris IA -->
+            <div class="cta-box">
+                <h2>🚀 L'offre Polaris IA</h2>
+                <p style="font-size: 18px;">Chez Polaris IA, notre rôle, c'est de vous faire gagner du temps et d'éviter les erreurs coûteuses.</p>
+
+                <div class="pricing-card" style="margin-top: 30px;">
+                    <h3>Pack Prospection Automatisée</h3>
+
+                    <div class="price">
+                        1500€<span style="font-size: 24px; color: var(--text-light);">/mois</span>
+                    </div>
+
+                    <div style="text-align: left; margin: 20px 0;">
+                        <p><strong>Inclus :</strong></p>
+                        <ul class="feature-list">
+                            <li>Jusqu'à 50 nouveaux prospects qualifiés par jour</li>
+                            <li>Mise en place en 15 à 30 jours</li>
+                            <li>Accès complet au CRM</li>
+                            <li>Dashboard d'analyse en temps réel</li>
+                            <li>Emails personnalisés (soumis à votre validation)</li>
+                            <li>Support et optimisation continue</li>
+                        </ul>
+                    </div>
+
+                    <div class="alert alert-warning" style="text-align: left;">
+                        <p><strong>Frais de setup habituels :</strong> <span class="old-price">500€</span></p>
+                        <p style="font-size: 20px; color: var(--success-color); margin-top: 10px;">
+                            <strong>🎁 OFFERTS aujourd'hui pour les 10 premières personnes !</strong>
+                        </p>
+                    </div>
+
+                    <button class="btn btn-primary" style="font-size: 18px; padding: 20px 40px;" onclick="window.location.href='#contact'">
+                        Je veux mettre en place ce système
+                    </button>
+                </div>
+
+                <p style="margin-top: 30px; font-size: 14px; opacity: 0.9;">
+                    <strong>Important :</strong> Aucun mail n'est envoyé sans votre validation. Vous gardez le contrôle total.
+                </p>
+            </div>
+
+            <!-- Offres avancées -->
+            <div class="content-section">
+                <h2>🎯 Offres avancées</h2>
+                <p>Pour certains clients, on va encore plus loin :</p>
+                <ul class="feature-list">
+                    <li>Automatisation des réponses</li>
+                    <li>Qualification automatique des prospects</li>
+                    <li>Prise de rendez-vous automatisée</li>
+                    <li><strong>Et parfois même le closing</strong></li>
+                </ul>
+                <p style="margin-top: 20px; font-size: 18px;">
+                    <strong>Le closing, c'est simple :</strong><br>
+                    👉 On prend en charge les appels commerciaux jusqu'à la vente.
+                </p>
+            </div>
+
+            <!-- Calcul ROI -->
+            <div class="solution-box">
+                <h2>💰 Calcul de ROI</h2>
+                <p><strong>Faisons un calcul simple ensemble.</strong></p>
+
+                <div style="background: white; padding: 20px; border-radius: 8px; margin: 20px 0;">
+                    <p><strong>Si ce système vous permet de générer :</strong></p>
+                    <ul style="list-style: none; padding: 0; margin: 20px 0;">
+                        <li style="padding: 10px 0; font-size: 18px;">
+                            📊 2 000 € de revenus supplémentaires par mois
+                        </li>
+                        <li style="padding: 10px 0; font-size: 18px;">
+                            📊 ou 3 000 € de revenus supplémentaires par mois
+                        </li>
+                    </ul>
+                    <p style="font-size: 20px; color: var(--success-color); margin-top: 20px;">
+                        <strong>👉 L'investissement est rentabilisé très rapidement.</strong>
+                    </p>
+                </div>
+
+                <p>Bien sûr, ce sont des estimations. Mais elles sont basées sur des cas réels.</p>
+            </div>
+
+            <!-- Conclusion -->
+            <div class="cta-box">
+                <h2>🎯 Ce que vous devez retenir</h2>
+                <ul style="text-align: left; max-width: 600px; margin: 20px auto;">
+                    <li style="padding: 10px 0; color: white; font-size: 18px;">
+                        ✅ La prospection peut être automatisée
+                    </li>
+                    <li style="padding: 10px 0; color: white; font-size: 18px;">
+                        ✅ Personnalisée
+                    </li>
+                    <li style="padding: 10px 0; color: white; font-size: 18px;">
+                        ✅ Et scalable
+                    </li>
+                    <li style="padding: 10px 0; color: white; font-size: 18px;">
+                        ✅ Sans perdre l'humain
+                    </li>
+                </ul>
+
+                <div style="background: white; padding: 30px; border-radius: 12px; margin-top: 30px;">
+                    <h3 style="color: var(--primary-color);">📞 Prêt à passer à l'action ?</h3>
+                    <p style="color: var(--text-dark); margin: 20px 0;">
+                        Si vous voulez mettre en place ce système sans perdre des mois à apprendre et tester, on peut en discuter ensemble.
+                    </p>
+
+                    <div id="contact" style="margin-top: 30px;">
+                        <h3 style="color: var(--text-dark);">Contactez-nous maintenant</h3>
+                        <form id="contactForm" style="margin-top: 20px;">
+                            <div class="form-group">
+                                <input type="text" id="contactNom" placeholder="Votre nom" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="contactEmail" placeholder="Votre email" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="tel" id="contactTel" placeholder="Votre téléphone" required>
+                            </div>
+                            <button type="submit" class="btn btn-primary">
+                                Demander un échange personnalisé
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Polaris IA - Tous droits réservés</p>
+    </footer>
+
+    <script>
+        // Gestion du formulaire de contact
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Merci pour votre intérêt ! Notre équipe vous contactera dans les 24h.');
+            this.reset();
+        });
+
+        // Vérifier si le webinaire est expiré (exemple: après 7 jours)
+        const webinarDate = new Date('2025-01-20'); // À adapter
+        const today = new Date();
+        const daysDiff = Math.floor((today - webinarDate) / (1000 * 60 * 60 * 24));
+
+        if (daysDiff > 7) {
+            window.location.href = 'expire.html';
+        }
+    </script>
+</body>
+</html>

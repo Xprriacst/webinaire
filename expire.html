@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Webinaire Terminé - Polaris IA</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .expired-icon {
+            font-size: 80px;
+            text-align: center;
+            margin-bottom: 30px;
+            opacity: 0.6;
+        }
+
+        .replay-card {
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-dark) 100%);
+            color: white;
+            padding: 40px;
+            border-radius: 12px;
+            margin: 30px 0;
+            text-align: center;
+        }
+
+        .replay-card h2 {
+            color: white;
+            margin-bottom: 20px;
+        }
+
+        .replay-card p {
+            color: rgba(255, 255, 255, 0.9);
+        }
+
+        .next-steps {
+            background: var(--bg-light);
+            padding: 30px;
+            border-radius: 12px;
+            margin: 30px 0;
+        }
+
+        .contact-card {
+            border: 2px solid var(--primary-color);
+            border-radius: 12px;
+            padding: 30px;
+            margin: 30px 0;
+        }
+
+        .urgency-box {
+            background: #fef3c7;
+            border-left: 4px solid #f59e0b;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <div class="logo">Polaris IA</div>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="main-card">
+            <div class="expired-icon text-center">
+                ⏰
+            </div>
+
+            <h1 class="text-center">Ce webinaire est terminé</h1>
+
+            <p class="text-center" style="font-size: 18px; color: var(--text-light); margin-bottom: 30px;">
+                Le webinaire en direct sur la prospection automatisée par l'IA s'est terminé.
+            </p>
+
+            <div class="alert alert-info">
+                <strong>Mais ce n'est pas trop tard !</strong> Vous pouvez toujours accéder au contenu et bénéficier de nos services.
+            </div>
+
+            <!-- Replay Section -->
+            <div class="replay-card">
+                <h2>📺 Accédez au replay complet</h2>
+                <p style="font-size: 18px; margin: 20px 0;">
+                    Visionnez l'enregistrement du webinaire et découvrez comment automatiser votre prospection
+                </p>
+
+                <button class="btn btn-primary" style="background: white; color: var(--primary-color); max-width: 400px; margin: 20px auto; display: block;" onclick="document.getElementById('replayForm').style.display='block'; this.style.display='none';">
+                    Demander l'accès au replay
+                </button>
+
+                <form id="replayForm" style="display: none; margin-top: 30px; background: white; padding: 30px; border-radius: 12px;">
+                    <h3 style="color: var(--text-dark); margin-bottom: 20px;">Remplissez le formulaire pour recevoir le replay</h3>
+                    <div class="form-group">
+                        <input type="text" id="replayNom" placeholder="Votre nom" required style="background: white;">
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="replayEmail" placeholder="Votre email" required style="background: white;">
+                    </div>
+                    <button type="submit" class="btn btn-primary">
+                        Recevoir le replay par email
+                    </button>
+                </form>
+            </div>
+
+            <div class="divider"></div>
+
+            <!-- Ce que vous avez manqué -->
+            <h2>Ce que vous avez manqué dans ce webinaire :</h2>
+
+            <ul class="feature-list mt-20">
+                <li>Comment prospecter automatiquement jusqu'à 50 annonceurs par jour</li>
+                <li>Les techniques d'emails qui obtiennent +40% de taux de réponse</li>
+                <li>La méthode complète de synchronisation avec votre CRM</li>
+                <li>Des exemples d'A/B testing avec résultats réels</li>
+                <li>Le calcul de ROI précis pour votre activité</li>
+                <li>Une offre spéciale avec les frais de setup offerts</li>
+            </ul>
+
+            <!-- Urgence -->
+            <div class="urgency-box mt-30">
+                <h3>⚡ Offre limitée dans le temps</h3>
+                <p>Les <strong>frais de setup de 500€</strong> sont encore offerts pour les prochaines inscriptions, mais cette offre ne durera pas.</p>
+                <p style="margin-top: 15px;"><strong>Nous ne prenons que 10 clients par mois</strong> pour garantir un accompagnement de qualité.</p>
+            </div>
+
+            <!-- Prochaines étapes -->
+            <div class="next-steps">
+                <h2>🚀 Que faire maintenant ?</h2>
+
+                <div class="stats-grid mt-30">
+                    <div class="stat-card">
+                        <div style="font-size: 40px; margin-bottom: 10px;">1️⃣</div>
+                        <p style="color: var(--text-dark);"><strong>Demandez le replay</strong> pour tout comprendre</p>
+                    </div>
+                    <div class="stat-card">
+                        <div style="font-size: 40px; margin-bottom: 10px;">2️⃣</div>
+                        <p style="color: var(--text-dark);"><strong>Réservez un appel</strong> avec notre équipe</p>
+                    </div>
+                    <div class="stat-card">
+                        <div style="font-size: 40px; margin-bottom: 10px;">3️⃣</div>
+                        <p style="color: var(--text-dark);"><strong>Lancez votre système</strong> en 15-30 jours</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contact Direct -->
+            <div class="contact-card">
+                <h2 class="text-center">💬 Discutons de votre projet</h2>
+                <p class="text-center" style="margin: 20px 0;">
+                    Vous voulez mettre en place un système de prospection automatisée ? Parlons-en directement.
+                </p>
+
+                <form id="contactForm" class="mt-30">
+                    <div class="form-group">
+                        <label for="nom">Nom complet *</label>
+                        <input type="text" id="nom" name="nom" required placeholder="Ex: Jean Dupont">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email professionnel *</label>
+                        <input type="email" id="email" name="email" required placeholder="Ex: jean.dupont@entreprise.com">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="telephone">Téléphone *</label>
+                        <input type="tel" id="telephone" name="telephone" required placeholder="Ex: +33 6 12 34 56 78">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="entreprise">Nom de l'entreprise *</label>
+                        <input type="text" id="entreprise" name="entreprise" required placeholder="Ex: Mon Média">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="objectif">Quel est votre objectif principal ?</label>
+                        <select id="objectif" name="objectif" required>
+                            <option value="">Sélectionnez votre objectif</option>
+                            <option value="augmenter-revenus">Augmenter mes revenus publicitaires</option>
+                            <option value="automatiser">Automatiser ma prospection</option>
+                            <option value="gagner-temps">Gagner du temps commercial</option>
+                            <option value="scaling">Scaler mon activité</option>
+                            <option value="autre">Autre</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary mt-20">
+                        Demander un rendez-vous stratégique
+                    </button>
+                </form>
+
+                <p class="text-center" style="font-size: 14px; color: var(--text-light); margin-top: 20px;">
+                    Nous vous répondrons sous 24h pour planifier un échange personnalisé
+                </p>
+            </div>
+
+            <!-- Témoignages / Stats -->
+            <div class="solution-box mt-30">
+                <h2>📊 Résultats de nos clients</h2>
+
+                <div class="stats-grid mt-30">
+                    <div class="stat-card">
+                        <div class="stat-number">50+</div>
+                        <div class="stat-label">Prospects/jour</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">+40%</div>
+                        <div class="stat-label">Taux de réponse</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">15-30j</div>
+                        <div class="stat-label">Mise en place</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">1500€</div>
+                        <div class="stat-label">Par mois</div>
+                    </div>
+                </div>
+
+                <p class="text-center mt-30" style="font-size: 18px;">
+                    <strong>Des résultats concrets, mesurables, et rentables dès les premières semaines.</strong>
+                </p>
+            </div>
+
+            <!-- FAQ Rapide -->
+            <div class="divider"></div>
+
+            <h2>❓ Questions fréquentes</h2>
+
+            <div class="alert alert-info mt-20" style="text-align: left;">
+                <h3>Combien de temps faut-il pour voir les premiers résultats ?</h3>
+                <p>La mise en place prend entre 15 et 30 jours. Les premiers prospects entrent dans votre CRM dès la première semaine d'activation.</p>
+            </div>
+
+            <div class="alert alert-info" style="text-align: left;">
+                <h3>Dois-je valider les emails avant envoi ?</h3>
+                <p>Oui, absolument. Aucun email n'est envoyé sans votre validation. Vous gardez le contrôle total sur la communication.</p>
+            </div>
+
+            <div class="alert alert-info" style="text-align: left;">
+                <h3>Combien de clients prenez-vous par mois ?</h3>
+                <p>Nous limitons volontairement à 10 nouveaux clients par mois pour garantir un accompagnement personnalisé et de qualité.</p>
+            </div>
+
+            <div class="alert alert-info" style="text-align: left;">
+                <h3>L'offre des frais de setup offerts est-elle encore valable ?</h3>
+                <p>Oui, pour les prochaines inscriptions. Mais cette offre peut se terminer à tout moment selon le nombre de places disponibles.</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Polaris IA - Tous droits réservés</p>
+        <p style="margin-top: 10px;">
+            <a href="mailto:contact@polaris-ia.com" style="color: rgba(255, 255, 255, 0.8); text-decoration: none;">contact@polaris-ia.com</a>
+        </p>
+    </footer>
+
+    <script>
+        // Gestion du formulaire de contact
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            const formData = {
+                nom: document.getElementById('nom').value,
+                email: document.getElementById('email').value,
+                telephone: document.getElementById('telephone').value,
+                entreprise: document.getElementById('entreprise').value,
+                objectif: document.getElementById('objectif').value
+            };
+
+            // Simulation d'envoi (à remplacer par votre API)
+            console.log('Données du formulaire:', formData);
+
+            // Message de confirmation
+            alert('Merci pour votre demande ! Notre équipe vous contactera dans les 24 heures pour planifier un échange personnalisé.');
+
+            // Réinitialisation du formulaire
+            this.reset();
+        });
+
+        // Gestion du formulaire de replay
+        document.getElementById('replayForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            const replayData = {
+                nom: document.getElementById('replayNom').value,
+                email: document.getElementById('replayEmail').value
+            };
+
+            console.log('Demande de replay:', replayData);
+
+            alert('Parfait ! Vous allez recevoir le lien du replay dans les prochaines minutes à l\'adresse ' + replayData.email);
+
+            this.reset();
+            this.style.display = 'none';
+        });
+    </script>
+</body>
+</html>
