@@ -108,8 +108,14 @@
     </footer>
 
     <script>
-        document.getElementById('registrationForm').addEventListener('submit', function(e) {
+        // Configuration du webhook n8n
+        const N8N_WEBHOOK_URL = 'VOTRE_URL_WEBHOOK_N8N_ICI';
+
+        document.getElementById('registrationForm').addEventListener('submit', async function(e) {
             e.preventDefault();
+
+            const submitButton = this.querySelector('button[type="submit"]');
+            const originalButtonText = submitButton.textContent;
 
             // Récupération des données du formulaire
             const formData = {
@@ -117,14 +123,44 @@
                 email: document.getElementById('email').value,
                 telephone: document.getElementById('telephone').value,
                 entreprise: document.getElementById('entreprise').value,
-                poste: document.getElementById('poste').value
+                poste: document.getElementById('poste').value,
+                date_inscription: new Date().toISOString()
             };
 
             // Stockage des données dans localStorage pour les réutiliser
             localStorage.setItem('webinarRegistration', JSON.stringify(formData));
 
-            // Redirection vers la page de confirmation
-            window.location.href = 'confirmation.html';
+            // Désactiver le bouton et afficher un loader
+            submitButton.disabled = true;
+            submitButton.textContent = 'Inscription en cours...';
+
+            try {
+                // Envoi des données à n8n
+                const response = await fetch(N8N_WEBHOOK_URL, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify(formData)
+                });
+
+                if (!response.ok) {
+                    throw new Error('Erreur lors de l\'envoi');
+                }
+
+                // Redirection vers la page de confirmation
+                window.location.href = 'confirmation.html';
+
+            } catch (error) {
+                console.error('Erreur:', error);
+
+                // Réactiver le bouton
+                submitButton.disabled = false;
+                submitButton.textContent = originalButtonText;
+
+                // Afficher un message d'erreur
+                alert('Une erreur est survenue lors de l\'inscription. Veuillez réessayer ou nous contacter directement.');
+            }
         });
     </script>
 </body>
