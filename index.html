@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Webinaire - Prospection Automatisée par l'IA | Polaris IA</title>
+    <meta name="description" content="Découvrez comment prospecter automatiquement jusqu'à 50 annonceurs par jour grâce à l'IA et l'automatisation.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <div class="logo">Polaris IA</div>
+            <div class="badge">Webinaire Gratuit</div>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="main-card">
+            <div class="badge">Formation Exclusive</div>
+
+            <h1>Prospectez automatiquement 50 annonceurs par jour grâce à l'IA</h1>
+
+            <p style="font-size: 18px; color: var(--text-dark); margin-bottom: 30px;">
+                <strong>Webinaire gratuit</strong> présenté par <strong>Loïc Deparis</strong>, Responsable des Ventes chez Polaris IA
+            </p>
+
+            <div class="alert alert-info">
+                <strong>🎁 Bonus exclusif pour les participants :</strong> Une méthodologie complète qui vaut plusieurs milliers d'euros en consulting, offerte gratuitement à tous les présents.
+            </div>
+
+            <h2 class="mt-30">Ce que vous allez découvrir :</h2>
+
+            <ul class="feature-list">
+                <li>Comment mettre en place un système de prospection 100% automatisé</li>
+                <li>Les techniques pour générer jusqu'à 50 nouveaux prospects qualifiés par jour</li>
+                <li>Comment personnaliser vos emails à grande échelle sans perdre l'humain</li>
+                <li>Les secrets des emails qui obtiennent +40% de taux de réponse</li>
+                <li>La méthode pour synchroniser automatiquement vos prospects dans votre CRM</li>
+                <li>Comment augmenter vos revenus publicitaires tout en réduisant vos coûts</li>
+            </ul>
+
+            <div class="divider"></div>
+
+            <h2>Qui devrait assister à ce webinaire ?</h2>
+
+            <p>Ce webinaire est parfait pour vous si :</p>
+
+            <ul class="feature-list">
+                <li>Vous êtes éditeur de presse ou média et vos revenus publicitaires stagnent ou baissent</li>
+                <li>Vous n'avez ni le temps, ni les ressources pour prospecter efficacement</li>
+                <li>Vous voulez automatiser votre prospection sans perdre la personnalisation</li>
+                <li>Vous cherchez des solutions concrètes et éprouvées sur le terrain</li>
+            </ul>
+
+            <div class="divider"></div>
+
+            <h2>Inscrivez-vous maintenant</h2>
+
+            <p>Places limitées - Remplissez le formulaire ci-dessous pour recevoir votre lien de participation</p>
+
+            <form id="registrationForm" class="mt-30">
+                <div class="form-group">
+                    <label for="nom">Nom complet *</label>
+                    <input type="text" id="nom" name="nom" required placeholder="Ex: Jean Dupont">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email professionnel *</label>
+                    <input type="email" id="email" name="email" required placeholder="Ex: jean.dupont@entreprise.com">
+                </div>
+
+                <div class="form-group">
+                    <label for="telephone">Téléphone *</label>
+                    <input type="tel" id="telephone" name="telephone" required placeholder="Ex: +33 6 12 34 56 78">
+                </div>
+
+                <div class="form-group">
+                    <label for="entreprise">Nom de l'entreprise *</label>
+                    <input type="text" id="entreprise" name="entreprise" required placeholder="Ex: Mon Média">
+                </div>
+
+                <div class="form-group">
+                    <label for="poste">Votre fonction *</label>
+                    <select id="poste" name="poste" required>
+                        <option value="">Sélectionnez votre fonction</option>
+                        <option value="direction">Direction / CEO</option>
+                        <option value="commercial">Responsable Commercial</option>
+                        <option value="marketing">Responsable Marketing</option>
+                        <option value="redaction">Rédaction en Chef</option>
+                        <option value="autre">Autre</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn btn-primary mt-20">
+                    Réserver ma place au webinaire
+                </button>
+            </form>
+
+            <p class="text-center" style="font-size: 14px; color: var(--text-light); margin-top: 20px;">
+                En vous inscrivant, vous acceptez de recevoir des communications de Polaris IA. Vous pouvez vous désinscrire à tout moment.
+            </p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Polaris IA - Tous droits réservés</p>
+    </footer>
+
+    <script>
+        document.getElementById('registrationForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            // Récupération des données du formulaire
+            const formData = {
+                nom: document.getElementById('nom').value,
+                email: document.getElementById('email').value,
+                telephone: document.getElementById('telephone').value,
+                entreprise: document.getElementById('entreprise').value,
+                poste: document.getElementById('poste').value
+            };
+
+            // Stockage des données dans localStorage pour les réutiliser
+            localStorage.setItem('webinarRegistration', JSON.stringify(formData));
+
+            // Redirection vers la page de confirmation
+            window.location.href = 'confirmation.html';
+        });
+    </script>
+</body>
+</html>
